@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T20:52:45.748Z",
+  "updatedAt": "2026-12-01T10:26:23.902Z",
   "gragams": {
     "runs": [],
     "totalKm": 0,
@@ -7,6 +7,16 @@
   },
   "alex": {
     "runs": [
+      {
+        "title": "Course à pied le matin",
+        "runner": "ALEX (#02)",
+        "distance": "6,0 km",
+        "dplus": "3 m",
+        "pace": "6:32 /km",
+        "hr": "142 bpm",
+        "date": "01/12/2026",
+        "url": "https://www.strava.com/activities/21186430971"
+      },
       {
         "title": "Course à pied le matin",
         "runner": "ALEX (#02)",
@@ -56,22 +66,22 @@
         "hr": "147 bpm",
         "date": "20/11/2026",
         "url": "https://www.strava.com/activities/21056066720"
-      },
-      {
-        "title": "On met le genou en tension tout doucement",
-        "runner": "ALEX (#02)",
-        "distance": "1,2 km",
-        "dplus": "2 m",
-        "pace": "6:47 /km",
-        "hr": "120 bpm",
-        "date": "16/11/2026",
-        "url": "https://www.strava.com/activities/21011750443"
       }
     ],
-    "totalKm": 27,
-    "totalDplus": 91
+    "totalKm": 32,
+    "totalDplus": 92
   },
   "recentRuns": [
+    {
+      "title": "Course à pied le matin",
+      "runner": "ALEX (#02)",
+      "distance": "6,0 km",
+      "dplus": "3 m",
+      "pace": "6:32 /km",
+      "hr": "142 bpm",
+      "date": "01/12/2026",
+      "url": "https://www.strava.com/activities/21186430971"
+    },
     {
       "title": "Course à pied le matin",
       "runner": "ALEX (#02)",
@@ -121,16 +131,6 @@
       "hr": "147 bpm",
       "date": "20/11/2026",
       "url": "https://www.strava.com/activities/21056066720"
-    },
-    {
-      "title": "On met le genou en tension tout doucement",
-      "runner": "ALEX (#02)",
-      "distance": "1,2 km",
-      "dplus": "2 m",
-      "pace": "6:47 /km",
-      "hr": "120 bpm",
-      "date": "16/11/2026",
-      "url": "https://www.strava.com/activities/21011750443"
     }
   ]
 }
