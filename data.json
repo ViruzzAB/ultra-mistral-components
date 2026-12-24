@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:03:42.151Z",
+  "updatedAt": "2026-12-24T13:20:26.122Z",
   "gragams": {
     "runs": [],
     "totalKm": 0,
@@ -7,6 +7,16 @@
   },
   "alex": {
     "runs": [
+      {
+        "title": "Course à pied le midi",
+        "runner": "ALEX (#02)",
+        "distance": "5,3 km",
+        "dplus": "21 m",
+        "pace": "5:50 /km",
+        "hr": "168 bpm",
+        "date": "24/12/2026",
+        "url": "https://www.strava.com/activities/21453395590"
+      },
       {
         "title": "10km de la Durance",
         "runner": "ALEX (#02)",
@@ -56,22 +66,22 @@
         "hr": "163 bpm",
         "date": "07/12/2026",
         "url": "https://www.strava.com/activities/21263038744"
-      },
-      {
-        "title": "Course à pied en soirée",
-        "runner": "ALEX (#02)",
-        "distance": "6,5 km",
-        "dplus": "8 m",
-        "pace": "6:36 /km",
-        "hr": "119 bpm",
-        "date": "05/12/2026",
-        "url": "https://www.strava.com/activities/21240941383"
       }
     ],
-    "totalKm": 40,
-    "totalDplus": 142
+    "totalKm": 38,
+    "totalDplus": 155
   },
   "recentRuns": [
+    {
+      "title": "Course à pied le midi",
+      "runner": "ALEX (#02)",
+      "distance": "5,3 km",
+      "dplus": "21 m",
+      "pace": "5:50 /km",
+      "hr": "168 bpm",
+      "date": "24/12/2026",
+      "url": "https://www.strava.com/activities/21453395590"
+    },
     {
       "title": "10km de la Durance",
       "runner": "ALEX (#02)",
@@ -121,16 +131,6 @@
       "hr": "163 bpm",
       "date": "07/12/2026",
       "url": "https://www.strava.com/activities/21263038744"
-    },
-    {
-      "title": "Course à pied en soirée",
-      "runner": "ALEX (#02)",
-      "distance": "6,5 km",
-      "dplus": "8 m",
-      "pace": "6:36 /km",
-      "hr": "119 bpm",
-      "date": "05/12/2026",
-      "url": "https://www.strava.com/activities/21240941383"
     }
   ]
 }
