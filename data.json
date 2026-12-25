@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:57:06.012Z",
+  "updatedAt": "2026-12-25T13:09:16.967Z",
   "gragams": {
     "runs": [],
     "totalKm": 0,
@@ -7,6 +7,16 @@
   },
   "alex": {
     "runs": [
+      {
+        "title": "Course à pied le matin de Noël",
+        "runner": "ALEX (#02)",
+        "distance": "6,0 km",
+        "dplus": "65 m",
+        "pace": "6:07 /km",
+        "hr": "158 bpm",
+        "date": "25/12/2026",
+        "url": "https://www.strava.com/activities/21461951652"
+      },
       {
         "title": "Course à pied le midi",
         "runner": "ALEX (#02)",
@@ -56,22 +66,22 @@
         "hr": "165 bpm",
         "date": "08/12/2026",
         "url": "https://www.strava.com/activities/21276447079"
-      },
-      {
-        "title": "Course à pied dans l'après-midi",
-        "runner": "ALEX (#02)",
-        "distance": "6,0 km",
-        "dplus": "22 m",
-        "pace": "6:13 /km",
-        "hr": "163 bpm",
-        "date": "07/12/2026",
-        "url": "https://www.strava.com/activities/21263038744"
       }
     ],
     "totalKm": 38,
-    "totalDplus": 155
+    "totalDplus": 198
   },
   "recentRuns": [
+    {
+      "title": "Course à pied le matin de Noël",
+      "runner": "ALEX (#02)",
+      "distance": "6,0 km",
+      "dplus": "65 m",
+      "pace": "6:07 /km",
+      "hr": "158 bpm",
+      "date": "25/12/2026",
+      "url": "https://www.strava.com/activities/21461951652"
+    },
     {
       "title": "Course à pied le midi",
       "runner": "ALEX (#02)",
@@ -121,16 +131,6 @@
       "hr": "165 bpm",
       "date": "08/12/2026",
       "url": "https://www.strava.com/activities/21276447079"
-    },
-    {
-      "title": "Course à pied dans l'après-midi",
-      "runner": "ALEX (#02)",
-      "distance": "6,0 km",
-      "dplus": "22 m",
-      "pace": "6:13 /km",
-      "hr": "163 bpm",
-      "date": "07/12/2026",
-      "url": "https://www.strava.com/activities/21263038744"
     }
   ]
 }
